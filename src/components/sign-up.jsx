@@ -24,7 +24,7 @@ function LoginForm() {
           }`}
           onClick={() => setIsLoginMode(false)}>Signup
         </button>
-        <div className={`absolute top-0 h-full w-1/2 rounded-full bg-gradient-to-r from-blue-700 via-cyan-600 to-cyan-200 transition-all ${
+        <div className={`absolute top-0 h-full w-1/2 rounded-full bg-linear-to-r from-blue-700 via-cyan-600 to-cyan-200 transition-all ${
             isLoginMode ? "left-0" : "left-1/2"
           }`}
         ></div>
